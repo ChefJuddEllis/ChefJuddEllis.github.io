@@ -2,7 +2,7 @@
 
 Marketing site for Chef Judd Ellis, a private chef offering in home dining and small event experiences in the Central Florida area.
 
-The site is a single page with sections for hero, about, services, sample menus, testimonials, and a contact form. It is built with plain HTML, CSS, and JavaScript so that it can be hosted directly on GitHub Pages at `ChefJuddEllis.github.io`.
+The site is a single page with sections for hero, about, services, sample menus, testimonials, and a contact form. It is built with plain HTML, CSS, and JavaScript so that it can be hosted directly on GitHub Pages at `ChefJuddEllis.github.io`. The site was lovingly crafted by Michael Ellis, Community Manager and Founder of Commit Confidential - a firm offering idependent audit of open source and developer communities. 
 
 ## Project structure
 
